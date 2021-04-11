@@ -36,8 +36,7 @@
 ### Maze
 ![image](https://user-images.githubusercontent.com/57340671/114291741-bb34cf80-9ac4-11eb-8075-add60d10bc0e.png)
 ### Obstacles
-![image](https://user-images.githubusercontent.com/57340671/114291744-
-c0921a00-9ac4-11eb-9e13-af5164c96caa.png)
+![image](https://user-images.githubusercontent.com/57340671/114291744-c0921a00-9ac4-11eb-9e13-af5164c96caa.png)
 ### Light
 ![image](https://user-images.githubusercontent.com/57340671/114291747-c5ef6480-9ac4-11eb-8c7f-3096325f4c59.png)
 ### Other
